@@ -1,5 +1,5 @@
 {
- "data_read_at": "2026-11-28T18:12:50Z",
+ "data_read_at": "2026-11-29T07:11:45Z",
  "expected_cadence": {
   "name": "twice a day",
   "seconds": 43200,
@@ -38,7 +38,7 @@
   }
  },
  "place": "algarve",
- "read_at": "2026-11-28T18:12:50Z",
+ "read_at": "2026-11-29T07:11:45Z",
  "by": "collect/by-place-now.mjs (code, no model; data@PrompTugal.dinis), from this site's collected sources",
  "about": "Now in the Algarve: IPMA's warnings for the Faro district, Faro airport, and each place's nearest station. Not a warning service.",
  "warnings": {
@@ -51,39 +51,31 @@
   "icao": "LPFR",
   "name": "Faro airport",
   "within_nm": 40,
-  "at": "2026-11-28T18:04:11Z",
+  "at": "2026-11-29T07:03:59Z",
   "airline": [
    {
-    "callsign": "EZY92YP",
-    "airline": "EZY",
-    "type": "A20N",
-    "alt_ft": 36975,
-    "on_ground": false,
-    "ground_speed_kt": 400.1
-   },
-   {
-    "callsign": "RYR7QB",
+    "callsign": "RYR25AG",
     "airline": "RYR",
-    "type": "B38M",
-    "alt_ft": 38000,
-    "on_ground": false,
-    "ground_speed_kt": 472.7
-   },
-   {
-    "callsign": "TAP1905",
-    "airline": "TAP",
-    "type": "E190",
-    "alt_ft": 9950,
-    "on_ground": false,
-    "ground_speed_kt": 299.9
-   },
-   {
-    "callsign": "TFL80W",
-    "airline": "TFL",
-    "type": "B38M",
+    "type": "B738",
     "alt_ft": 36000,
     "on_ground": false,
-    "ground_speed_kt": 494.3
+    "ground_speed_kt": 450.9
+   },
+   {
+    "callsign": "RYR6WG",
+    "airline": "RYR",
+    "type": "B738",
+    "alt_ft": 36000,
+    "on_ground": false,
+    "ground_speed_kt": 443.6
+   },
+   {
+    "callsign": "TAP11VP",
+    "airline": "TAP",
+    "type": "E190",
+    "alt_ft": 23000,
+    "on_ground": false,
+    "ground_speed_kt": 315
    }
   ],
   "other_aircraft": 0,
@@ -95,123 +87,123 @@
   {
    "place": "faro",
    "station": "Faro (Aeródromo)",
-   "temp_c": 16.9
+   "temp_c": 10.5
   },
   {
    "place": "loule",
    "station": "Loulé (CML)",
-   "temp_c": 16.9
+   "temp_c": 6.9
   },
   {
    "place": "quarteira",
    "station": "Loulé (CML)",
-   "temp_c": 16.9
+   "temp_c": 6.9
   },
   {
    "place": "silves",
    "station": "Portimão (Praia da Rocha)",
-   "temp_c": 17.1
+   "temp_c": 12.4
   },
   {
    "place": "tavira",
    "station": "Tavira",
-   "temp_c": 17.3
+   "temp_c": 10.9
   },
   {
    "place": "vila-real-de-santo-antonio",
    "station": "Vila Real de S. António",
-   "temp_c": 16.9
+   "temp_c": 11.8
   },
   {
    "place": "portimao",
    "station": "Portimão (Praia da Rocha)",
-   "temp_c": 17.1
+   "temp_c": 12.4
   },
   {
    "place": "lagos",
    "station": "Portimão (Aeródromo)",
-   "temp_c": 17.7
+   "temp_c": 8.1
   },
   {
    "place": "olhao",
    "station": "Olhão, EPPO",
-   "temp_c": 17.6
+   "temp_c": 13.2
   },
   {
    "place": "albufeira",
    "station": "Albufeira",
-   "temp_c": 16.2
+   "temp_c": 11.3
   },
   {
    "place": "lagoa",
    "station": "Portimão (Praia da Rocha)",
-   "temp_c": 17.1
+   "temp_c": 12.4
   },
   {
    "place": "monchique",
    "station": "Fóia",
-   "temp_c": 10.1
+   "temp_c": 9.1
   },
   {
    "place": "aljezur",
    "station": "Aljezur",
-   "temp_c": 17.2
+   "temp_c": 4.9
   },
   {
    "place": "vila-do-bispo",
    "station": "Sagres",
-   "temp_c": 16.7
+   "temp_c": 11.7
   },
   {
    "place": "castro-marim",
    "station": "Castro Marim (RN Sapal)",
-   "temp_c": 17.6
+   "temp_c": 11.1
   },
   {
    "place": "alcoutim",
    "station": "Alcoutim, Mart.Longo",
-   "temp_c": 16.5
+   "temp_c": 9.1
   },
   {
    "place": "sao-bras-de-alportel",
    "station": "Olhão, EPPO",
-   "temp_c": 17.6
+   "temp_c": 13.2
   }
  ],
  "reads": {
   "observations": {
    "url": "https://data.promptugal.news/api/v1/ipma-observations/latest.json",
-   "at": "2026-11-28T18:11:48Z",
+   "at": "2026-11-29T07:10:28Z",
    "status": 200
   },
   "warnings": {
    "url": "https://data.promptugal.news/api/v1/ipma-warnings/latest.json",
-   "at": "2026-11-28T18:12:06Z",
+   "at": "2026-11-29T07:10:46Z",
    "status": 200
   },
   "forecasts": {
    "url": "https://data.promptugal.news/api/v1/ipma-city-forecasts/latest.json",
-   "at": "2026-11-28T18:10:13Z",
+   "at": "2026-11-29T07:08:53Z",
    "status": 200
   },
   "fire-risk": {
    "url": "https://data.promptugal.news/api/v1/ipma-fire-risk/latest.json",
-   "at": "2026-11-28T18:11:41Z",
+   "at": "2026-11-29T07:10:21Z",
    "status": 200
   },
   "uv": {
    "url": "https://data.promptugal.news/api/v1/ipma-uv/latest.json",
-   "at": "2026-11-28T18:12:03Z",
+   "at": "2026-11-29T07:10:43Z",
    "status": 200
   },
   "sea": {
    "url": "https://data.promptugal.news/api/v1/ipma-sea/latest.json",
-   "at": "2026-11-28T18:11:53Z",
+   "at": "2026-11-29T07:10:34Z",
    "status": 200
   },
   "adsb": {
    "url": "https://data.promptugal.news/api/v1/adsb-faro/latest.json",
-   "at": "2026-11-28T18:04:11Z",
+   "at": "2026-11-29T07:03:59Z",
    "status": 200
   }
  }

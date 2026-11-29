@@ -1,5 +1,5 @@
 {
- "data_read_at": "2026-11-28T18:11:48Z",
+ "data_read_at": "2026-11-29T07:10:28Z",
  "expected_cadence": {
   "name": "twice a day",
   "seconds": 43200,
@@ -46,7 +46,7 @@
    }
   }
  },
- "commit": "f0cc2699405b004ae1b6e7cc5179ac8336817f25",
+ "commit": "edccbbd31d6de35d2df89780ded80c33e9bcab13",
  "rows": [
   {
    "date": "2026-11-17",
@@ -271,8 +271,8 @@
     "low_c": 8.8,
     "high_c": 13.8,
     "rain_mm": 0,
-    "hours": 18,
-    "complete": false
+    "hours": 24,
+    "complete": true
    },
    "forecast": {
     "d1": {
@@ -292,6 +292,42 @@
      "rain_mm": null
     },
     "d3": null
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "observed": {
+    "low_c": 8.8,
+    "high_c": 9.1,
+    "rain_mm": 0,
+    "hours": 7,
+    "complete": false
+   },
+   "forecast": {
+    "d1": {
+     "issued": "2026-11-28T17:31:02",
+     "read_at": "2026-11-28T18:10:40Z",
+     "t_min_c": 10.3,
+     "t_max_c": 20.5,
+     "rain_prob_pct": 0,
+     "rain_mm": null
+    },
+    "d2": {
+     "issued": "2026-11-27T17:31:02",
+     "read_at": "2026-11-27T18:10:36Z",
+     "t_min_c": 10.3,
+     "t_max_c": 20.5,
+     "rain_prob_pct": 2,
+     "rain_mm": null
+    },
+    "d3": {
+     "issued": "2026-11-26T17:31:02",
+     "read_at": "2026-11-26T18:12:02Z",
+     "t_min_c": 10.3,
+     "t_max_c": 20.2,
+     "rain_prob_pct": 18,
+     "rain_mm": null
+    }
    }
   }
  ]

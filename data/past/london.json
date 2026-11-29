@@ -1,5 +1,5 @@
 {
- "data_read_at": "2026-11-28T18:05:17Z",
+ "data_read_at": "2026-11-29T07:04:30Z",
  "expected_cadence": {
   "name": "twice a day",
   "seconds": 43200,
@@ -61,7 +61,7 @@
    }
   }
  },
- "commit": "f0cc2699405b004ae1b6e7cc5179ac8336817f25",
+ "commit": "edccbbd31d6de35d2df89780ded80c33e9bcab13",
  "rows": [
   {
    "date": "2026-11-17",
@@ -261,10 +261,10 @@
   {
    "date": "2026-11-28",
    "observed": {
-    "rain_mm_mean": 6.9,
+    "rain_mm_mean": 8.1,
     "gauges": 7,
-    "readings_min": 71,
-    "complete": false
+    "readings_min": 96,
+    "complete": true
    },
    "forecast": {
     "d1": {
@@ -276,6 +276,27 @@
      "rain_mm": 8.2
     },
     "d2": null,
+    "d3": null
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "observed": {
+    "rain_mm_mean": 4.3,
+    "gauges": 7,
+    "readings_min": 27,
+    "complete": false
+   },
+   "forecast": {
+    "d1": null,
+    "d2": {
+     "issued": "2026-11-27T07:14:23Z",
+     "read_at": "2026-11-27T07:14:23Z",
+     "t_min_c": 5.7,
+     "t_max_c": 9.9,
+     "rain_prob_pct": null,
+     "rain_mm": 0.4
+    },
     "d3": null
    }
   }
