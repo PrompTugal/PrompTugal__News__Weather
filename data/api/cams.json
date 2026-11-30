@@ -1,5 +1,5 @@
 {
- "data_read_at": "2026-11-29T18:04:48Z",
+ "data_read_at": "2026-11-30T07:04:06Z",
  "expected_cadence": {
   "name": "twice a day",
   "seconds": 43200,
@@ -21,11 +21,11 @@
  },
  "source": "cams",
  "title": "Public live cameras: where they are and whether they are up",
- "read_at": "2026-11-29T18:04:48Z",
+ "read_at": "2026-11-30T07:04:06Z",
  "provenance": {
   "source": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
   "page": "https://data.promptugal.news/sources/cams/",
-  "read_at": "2026-11-29T18:04:48Z",
+  "read_at": "2026-11-30T07:04:06Z",
   "by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
   "terms": "Official cameras of public bodies and operators' own pages only, by link; each camera's terms are recorded in register/cams.json (terms_page, terms_summary, licence_link). We ask for the operator's page only, once an hour, and keep only whether it answered and whether it still carries a player: never a frame, snapshot or stream, no face or plate recognition, no recording. Never an unsecured private camera. Take-down on request. Rules confirmed by Dinis Cruz on 18 November 2026, about 19:00 UTC (official cameras only; the operator's own embed or a link; never record; MEO BeachCam through its official embeds; Windy's webcams API under its terms, attributed). Not reviewed by a person.",
   "register": "register/cams.json"
@@ -33,8 +33,8 @@
  "about": "Public live cameras in the places we cover, from official operators only, each with its operator, place, coordinates, terms and licence link, and whether its operator's page is up. Status comes from the operator's page only; no frame, picture or stream is fetched, kept or analysed. Watch each camera on its operator's page.",
  "counts": {
   "cameras": 24,
-  "up": 1,
-  "down": 2,
+  "up": 3,
+  "down": 0,
   "not_checked": 21,
   "places": 11,
   "pages_asked": 2
@@ -121,12 +121,12 @@
     "url": "https://www.portodelisboa.pt/politica-de-privacidade",
     "holder": "APL Administração do Porto de Lisboa (Tejo Live)"
    },
-   "state": "down",
-   "http": "error",
-   "checked_at": "2026-11-29T18:04:48Z",
-   "since": "2026-11-29T18:04:48Z",
-   "checks": 55,
-   "up_checks": 54,
+   "state": "up",
+   "http": 200,
+   "checked_at": "2026-11-30T07:04:06Z",
+   "since": "2026-11-30T07:04:06Z",
+   "checks": 56,
+   "up_checks": 55,
    "history": [
     {
      "at": "2026-11-18T18:55:16Z",
@@ -137,6 +137,11 @@
      "at": "2026-11-29T18:04:48Z",
      "state": "down",
      "http": "error"
+    },
+    {
+     "at": "2026-11-30T07:04:06Z",
+     "state": "up",
+     "http": 200
     }
    ],
    "provenance": {
@@ -145,7 +150,7 @@
     "listed_at": "2026-11-18T00:00:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "one GET of the operator page (HTML only; bytes dropped; no frame or stream)",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://www.portodelisboa.pt/politica-de-privacidade",
     "terms_checked": "2026-11-18T00:00:00Z"
@@ -175,12 +180,12 @@
     "url": "https://www.portodelisboa.pt/politica-de-privacidade",
     "holder": "APL Administração do Porto de Lisboa (Tejo Live)"
    },
-   "state": "down",
-   "http": "error",
-   "checked_at": "2026-11-29T18:04:48Z",
-   "since": "2026-11-29T18:04:48Z",
-   "checks": 55,
-   "up_checks": 54,
+   "state": "up",
+   "http": 200,
+   "checked_at": "2026-11-30T07:04:06Z",
+   "since": "2026-11-30T07:04:06Z",
+   "checks": 56,
+   "up_checks": 55,
    "history": [
     {
      "at": "2026-11-18T18:55:16Z",
@@ -191,6 +196,11 @@
      "at": "2026-11-29T18:04:48Z",
      "state": "down",
      "http": "error"
+    },
+    {
+     "at": "2026-11-30T07:04:06Z",
+     "state": "up",
+     "http": 200
     }
    ],
    "provenance": {
@@ -199,7 +209,7 @@
     "listed_at": "2026-11-18T00:00:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "one GET of the operator page (HTML only; bytes dropped; no frame or stream)",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://www.portodelisboa.pt/politica-de-privacidade",
     "terms_checked": "2026-11-18T00:00:00Z"
@@ -231,10 +241,10 @@
    },
    "state": "up",
    "http": 200,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-18T18:55:16Z",
-   "checks": 55,
-   "up_checks": 55,
+   "checks": 56,
+   "up_checks": 56,
    "history": [
     {
      "at": "2026-11-18T18:55:16Z",
@@ -248,7 +258,7 @@
     "listed_at": "2026-11-18T00:00:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "one GET of the operator page (HTML only; bytes dropped; no frame or stream)",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://meteorologia.aemtg.pt/video",
     "terms_checked": null
@@ -280,10 +290,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -297,7 +307,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -329,10 +339,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -346,7 +356,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -378,10 +388,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -395,7 +405,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -427,10 +437,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -444,7 +454,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -476,10 +486,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -493,7 +503,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -525,10 +535,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -542,7 +552,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -574,10 +584,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -591,7 +601,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -623,10 +633,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -640,7 +650,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -672,10 +682,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -689,7 +699,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -721,10 +731,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -738,7 +748,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -770,10 +780,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -787,7 +797,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -819,10 +829,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -836,7 +846,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -868,10 +878,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -885,7 +895,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -917,10 +927,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -934,7 +944,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -966,10 +976,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -983,7 +993,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -1015,10 +1025,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -1032,7 +1042,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -1064,10 +1074,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -1081,7 +1091,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -1113,10 +1123,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -1130,7 +1140,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -1162,10 +1172,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -1179,7 +1189,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://beachcam.meo.pt/termos-e-condicoes/",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -1211,10 +1221,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -1228,7 +1238,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://www.skylinewebcams.com/en/terms-of-use.html",
     "terms_checked": "2026-11-19T17:50:00Z"
@@ -1260,10 +1270,10 @@
    },
    "state": "not checked",
    "http": null,
-   "checked_at": "2026-11-29T18:04:48Z",
+   "checked_at": "2026-11-30T07:04:06Z",
    "since": "2026-11-19T17:49:02Z",
-   "checks": 14,
-   "up_checks": 14,
+   "checks": 15,
+   "up_checks": 15,
    "history": [
     {
      "at": "2026-11-19T17:49:02Z",
@@ -1277,7 +1287,7 @@
     "listed_at": "2026-11-19T17:50:00Z",
     "register": "https://github.com/PrompTugal/PrompTugal__News__Data/blob/dev/register/cams.json",
     "status_how": "not checked: the host refused our fetches",
-    "status_at": "2026-11-29T18:04:48Z",
+    "status_at": "2026-11-30T07:04:06Z",
     "status_by": "sources/cams/collect.mjs (code, no model; run by data.b@PrompTugal.dinis)",
     "licence": "https://www.skylinewebcams.com/en/terms-of-use.html",
     "terms_checked": "2026-11-19T17:50:00Z"

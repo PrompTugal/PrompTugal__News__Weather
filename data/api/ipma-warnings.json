@@ -1,5 +1,5 @@
 {
- "data_read_at": "2026-11-29T18:12:20Z",
+ "data_read_at": "2026-11-30T07:10:43Z",
  "expected_cadence": {
   "name": "twice a day",
   "seconds": 43200,
@@ -22,20 +22,43 @@
  },
  "source": "ipma-warnings",
  "title": "IPMA weather warnings",
- "read_at": "2026-11-29T18:12:20Z",
+ "read_at": "2026-11-30T07:10:43Z",
  "provenance": {
   "source": "https://api.ipma.pt/open-data/forecast/warnings/warnings_www.json",
   "page": "https://www.ipma.pt/en/otempo/prev-sam/",
-  "read_at": "2026-11-29T18:12:20Z",
+  "read_at": "2026-11-30T07:10:43Z",
   "by": "sources/ipma-warnings/collect.mjs (code, no model; run by data@PrompTugal.dinis)",
   "terms": "IPMA: free to copy and use for personal or public use if the use has no profit-making or offensive purpose; always name IPMA as the source."
  },
  "about": "IPMA's weather warnings, every area: the active ones (yellow, orange, red) in full, and a count of the rest. Times as IPMA gives them (Portugal local time). Not a warning service: follow IPMA and ANEPC.",
  "counts": {
-  "active": 0,
-  "by_level": {},
+  "active": 2,
+  "by_level": {
+   "yellow": 2
+  },
   "green": 200,
   "areas": 25
  },
- "active": []
+ "active": [
+  {
+   "area": "ACE",
+   "area_name": "Azores, central group",
+   "type": "rain",
+   "type_pt": "Precipitação",
+   "level": "yellow",
+   "start": "2026-11-30T15:00:00",
+   "end": "2026-12-01T08:00:00",
+   "text": "Precipitação por vezes FORTE."
+  },
+  {
+   "area": "AOR",
+   "area_name": "Azores, eastern group",
+   "type": "rain",
+   "type_pt": "Precipitação",
+   "level": "yellow",
+   "start": "2026-12-01T03:00:00",
+   "end": "2026-12-01T21:00:00",
+   "text": "Precipitação por vezes FORTE."
+  }
+ ]
 }
