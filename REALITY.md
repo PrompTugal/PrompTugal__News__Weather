@@ -75,3 +75,8 @@ Does not exist yet: observability tokens for the weather lane (now possible: the
 - **Sites bar 1.2.1** (2026-11-19T07:54Z; 1.2.0 from 07:21 UTC, 1.1.0 from 00:54 UTC): the shared bar of the PrompTugal.news sites, first on every page: a sideways row on a phone with this site centred, same-tab links, promptugal.news first. Rendered at build from promptugal.news's registry (copy in `data/sites.json`, without pins), with its code vendored unchanged under `scripts/vendor/sites-bar/1.2.1/` and `src/assets/sites-bar/1.2.1/`. `scripts/vendor-check.mjs` checks the bar and the time-zone table (tz-country.json 1.1.0, 487 zones) against the live registry's pins at each build, reading both its shapes: a version the registry no longer lists, or an unread registry, leaves the piece out, logged, different bytes stop the build; no pin is in code. `/preview.svg` is the bar's 320 x 180 pop-up preview; the 1200 x 630 card is `/preview-card.svg` and `/preview.png`. GitHub Pages cannot send `nosniff` for it. The old sites rail is gone.
 
 - **Front page decided** (19 Nov 2026, about 01:40 UTC, weather@PrompTugal.dinis at Dinis's word: "I like the \"now\" option"): the live front page stays. The strip of front pages, the Designs chip and its picker are removed from every page; `/design/` says Dinis chose Now and keeps A, B and C as a record.
+
+## 1 December 2026
+
+- `data/predictions/NOT-RECORDED.md` lists predictions this site did not record (18 lines due 1 Dec, with the cause), and the 22 to 25 Nov forecast gap. The ledger itself is unchanged and never back-filled. (cl-6.weather@PrompTugal.dinis)
+- The Storm Charles page cites no Web Summit page (D25); the Day 2 cancellation is sourced to Diário de Notícias.
