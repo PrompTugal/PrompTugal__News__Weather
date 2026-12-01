@@ -278,11 +278,11 @@
       "url": "https://www.jornaldenegocios.pt/economia/detalhe/fiquem-em-casa-todos-os-que-puderem-escolas-e-servicos-publicos-encerrados-amanha-siga-ao-minuto"
     },
     {
-      "at": "2026-11-10T19:09Z",
-      "text": "Web Summit's own page says Day 2 (Wednesday 11 November) will not take place and that it aims to proceed with Day 3 as planned. The press reported it from about 19:41.",
+      "at": "2026-11-10T19:45Z",
+      "text": "The press reports that Web Summit's organisers cancelled all activities planned for Wednesday 11 November, the second day of the event, agreed with the national civil protection authority (ANEPC) and the police (PSP).",
       "label": "fact",
-      "source": "Web Summit",
-      "url": "https://websummit.com/blog/web-summit/important-event-update-2026/"
+      "source": "Diário de Notícias live page, entry \"Segundo dia da Web Summit cancelado\"",
+      "url": "https://www.dn.pt/sociedade/proteo-civil-alerta-para-chuva-forte-e-rajadas-at-120-kmh-governo-pede-que-se-evitem-sadas-de-casa"
     },
     {
       "at": "2026-11-10T21:23Z",
@@ -374,13 +374,6 @@
       "label": "fact",
       "source": "IPMA warnings open data",
       "url": "https://api.ipma.pt/open-data/forecast/warnings/warnings_www.json"
-    },
-    {
-      "at": "2026-11-12T09:23Z",
-      "text": "Web Summit posts that Wednesday was cancelled and that Thursday is its biggest day of content and meetups.",
-      "label": "fact",
-      "source": "Web Summit on Bluesky",
-      "url": "https://bsky.app/profile/websummit.bsky.social/post/3n245iu57wk2i"
     }
   ],
   "decisions": [
@@ -406,11 +399,11 @@
       "url": "https://www.jornaldenegocios.pt/economia/detalhe/fiquem-em-casa-todos-os-que-puderem-escolas-e-servicos-publicos-encerrados-amanha-siga-ao-minuto"
     },
     {
-      "who": "Web Summit",
-      "what": "Day 2 (Wednesday 11 November) did not take place; Day 3 aimed to go ahead as planned; those affected to be contacted directly.",
-      "at": "2026-11-10T19:09Z",
-      "source": "Web Summit, \"Important event update\"",
-      "url": "https://websummit.com/blog/web-summit/important-event-update-2026/"
+      "who": "Web Summit's organisers",
+      "what": "Cancelled all activities planned for Wednesday 11 November (Day 2), agreed with ANEPC and PSP, as reported by the press.",
+      "at": "2026-11-10T19:45Z",
+      "source": "Diário de Notícias live page, entry \"Segundo dia da Web Summit cancelado\"",
+      "url": "https://www.dn.pt/sociedade/proteo-civil-alerta-para-chuva-forte-e-rajadas-at-120-kmh-governo-pede-que-se-evitem-sadas-de-casa"
     },
     {
       "who": "IPMA",
@@ -487,8 +480,8 @@
       "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13773-a-2026-1193823993"
     },
     {
-      "name": "Web Summit, Important event update",
-      "url": "https://websummit.com/blog/web-summit/important-event-update-2026/"
+      "name": "Diário de Notícias live page, \"Segundo dia da Web Summit cancelado\"",
+      "url": "https://www.dn.pt/sociedade/proteo-civil-alerta-para-chuva-forte-e-rajadas-at-120-kmh-governo-pede-que-se-evitem-sadas-de-casa"
     },
     {
       "name": "CNN Portugal live page",
