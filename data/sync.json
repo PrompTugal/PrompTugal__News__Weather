@@ -1,12 +1,12 @@
 {
   "about": "Where data/now/, data/api/, data/past/ and data/map/ came from. data/now, data/api and data/past are copies of data.promptugal.news's API; data/map of files the PrompTugal.news Website repository publishes. Each value inside keeps its own source and time read.",
   "from": "https://data.promptugal.news/api/v1/",
-  "api_version": "v0.1.177",
-  "api_built_at": "2026-11-30T07:12:35.041Z",
+  "api_version": "v0.1.183",
+  "api_built_at": "2026-12-01T18:15:26.954Z",
   "maps_from": "https://github.com/PrompTugal/PrompTugal__News__Website",
   "maps_via": "local clone",
-  "commit": "5ef40337febcb01ab6050a5d1357d09db513e2a5",
-  "synced_at": "2026-11-30T07:18:47Z",
+  "commit": "5dc083814b94177a2dd4f9805dd0f4a393852b35",
+  "synced_at": "2026-12-01T18:18:45Z",
   "files": [
     {
       "from": "https://data.promptugal.news/api/v1/by-place/now/algarve.json",
